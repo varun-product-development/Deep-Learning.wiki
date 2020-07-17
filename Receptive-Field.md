@@ -1,0 +1,1 @@
+Receptive field is a window through which we see part / whole image.

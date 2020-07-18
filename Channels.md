@@ -13,6 +13,7 @@ Eye
 English Alphabets
 > > > > > * 26 small letters constitute 26 different channels, Similarly 26 capital letters constitute another set of 26 different channels
 ### Note: This is what you have to think, how many channels you want and what information it should contain. The more no. of channels you can extract the better model will be but it depends on trade off as well.
+### Note: To extract feature / channel information we need a separate kernal.
 
 
 

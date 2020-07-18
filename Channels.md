@@ -10,6 +10,7 @@ Eye
 
 English Alphabets
 > > > > > * 26 small letters constitute 26 different channels, Similarly 26 capital letters constitute another set of 26 different channels
-### Note: This is what you have to think, how many channels you want and what information it should contain. 
+### Note: This is what you have to think, how many channels you want and what information it should contain.
+
 
 

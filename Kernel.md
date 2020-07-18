@@ -1,0 +1,3 @@
+# Kernels / feature extractor / filter / feature detector :
+Kernels are used in CNN for extracting features from a Image. There is a separate kernel to extract separate features from the the image. e.g. kernel for horizontal edge detector will extract horizontal edge feature. Input for a kernel is a channel and output from a kernel is another channel. The output channel contains features of similar kind.
+A kernel is a 3X3 matrix that is randomly initialized to work on the input channel. To get the exact (close to exact) matrix value to clearly get the features out from the image we use back propagation.

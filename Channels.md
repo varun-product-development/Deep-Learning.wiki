@@ -1,6 +1,7 @@
 # Channels:
 * Container of Information of Specific kind.
 * Information that are contextually same are grouped in same channel.
+*  1 channel information is known as feature.
 * Contains intensity of information as well.
 * Analogy : TV channel: specific channel contains information of same type or similar in content.e.g. sports channel, news channel, cartoon channel.
 * Example: 
